@@ -1,0 +1,15 @@
+# Backend
+notes-Backend/target/
+notes-Backend/.mvn/
+notes-Backend/src/main/resources/application.properties
+
+# Frontend
+my-notes-Frontend/node_modules/
+my-notes-Frontend/dist/
+my-notes-Frontend/.env
+
+# General
+.env
+.DS_Store
+.idea
+.vscode
