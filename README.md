@@ -43,16 +43,14 @@ This project demonstrates real-world backend security practices and modern front
 ---
 
 ## 📸 Screenshots
-
-### Login
-![Login](Screenshots/login.png)
-
-### Notes Dashboard
-![Dashboard](Screenshots/notes-dashboard.png)
-
-### Favorite Notes
-![Favorite](Screenshots/favorite-note.png)
-
+"Screenshots\1.login.png"
+"Screenshots\2.register.png"
+"Screenshots\3.1.notes.drag.png"
+"Screenshots\3.2.favorite.png"
+"Screenshots\3.notes.png"
+"Screenshots\4.1.postman.register.png"
+"Screenshots\4.2.postman.login.png"
+"Screenshots\5.database.png"
 ---
 
 ## 🔐 Security Highlights
