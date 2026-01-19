@@ -1,98 +1,152 @@
-# Secure Notes – Java Full Stack Application
+# Secure Notes – Fullstack Application
 
-A secure full-stack Notes application built using **Spring Boot** and **React**, featuring **JWT authentication**, role-based access, and a clean REST API design.
-
-This project demonstrates real-world backend security practices and modern frontend integration, suitable for **Java Full-Stack Fresher roles**.
+A full‑stack **secure notes application** built with **Spring Boot**, **React**, **MySQL**, and **Docker**. The project demonstrates modern backend security practices, environment‑based configuration, and containerized deployment suitable for both local development and cloud environments.
 
 ---
 
 ## 🚀 Features
 
-- User Registration & Login (JWT Authentication)
-- Secure REST APIs with Spring Security
-- Create, Update, Delete Notes
-- Mark Notes as Favorite
-- Search Notes
-- Drag & Drop Note Reordering
-- Global Exception Handling
-- Clean Git & Security Practices (no secrets committed)
+* 🔐 JWT‑based authentication & authorization
+* 📝 Create, read, update, delete secure notes
+* 🌐 RESTful API with Spring Boot
+* ⚛️ React frontend (served via Nginx in Docker)
+* 🐬 MySQL database with persistent volumes
+* 🐳 Fully Dockerized (frontend, backend, database)
+* 🔑 Secrets managed via environment variables (no leaks)
 
 ---
 
-## 🛠 Tech Stack
+## 🧱 Tech Stack
 
-### Backend
-- Java 17
-- Spring Boot
-- Spring Security
-- JWT Authentication
-- JPA / Hibernate
-- MySQL
-- Maven
+**Backend**
 
-### Frontend
-- React (Vite)
-- Axios
-- Tailwind CSS
-- Drag & Drop (dnd-kit)
+* Java 17+
+* Spring Boot
+* Spring Security
+* JWT Authentication
+* JPA / Hibernate
+
+**Frontend**
+
+* React
+* Nginx (Docker image)
+
+**Database**
+
+* MySQL 8.0
+
+**DevOps**
+
+* Docker & Docker Compose
+* Environment‑based configuration (.env)
 
 ---
 
 ## 📂 Project Structure
 
+```
+secure-notes/
+│── docker-compose.yml
+│── .env.example
+│── notes-Backend/
+│   └── Dockerfile
+│── my-notes-Frontend/
+│   └── Dockerfile
+│── Screenshots/
+│── README.md
+```
+
+---
+
+## 🔐 Security Design
+
+* **No secrets are committed to GitHub**
+* All sensitive values (DB credentials, JWT secret) are injected via environment variables
+* `.env` is ignored by Git and used only locally
+* `.env.example` documents required variables safely
+
+---
+
+## 🛠️ Setup & Run (Local)
+
+### 1️⃣ Prerequisites
+
+* Docker Desktop
+* Git
+
+### 2️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Mohamed-Abdur-R/secure-notes-fullstack.git
+cd secure-notes-fullstack
+```
+
+### 3️⃣ Create `.env` file
+
+```bash
+cp .env.example .env
+```
+
+Fill in your own values inside `.env`.
+
+### 4️⃣ Run with Docker Compose
+
+```bash
+docker compose up --build
+```
+
+---
+
+## 🌐 Access the Application
+
+| Service     | URL                                            |
+| ----------- | ---------------------------------------------- |
+| Frontend    | [http://localhost:3000](http://localhost:3000) |
+| Backend API | [http://localhost:8080](http://localhost:8080) |
+| MySQL       | localhost:3307                                 |
+
 ---
 
 ## 📸 Screenshots
-"Screenshots\1.login.png"
-"Screenshots\2.register.png"
-"Screenshots\3.1.notes.drag.png"
-"Screenshots\3.2.favorite.png"
-"Screenshots\3.notes.png"
-"Screenshots\4.1.postman.register.png"
-"Screenshots\4.2.postman.login.png"
-"Screenshots\5.database.png"
----
 
-## 🔐 Security Highlights
+Screenshots are available in the `Screenshots/` directory:
 
-- JWT-based authentication
-- Stateless backend
-- Passwords stored using hashing
-- Sensitive configuration excluded via `.gitignore`
-- No credentials committed to GitHub
+* Login Page
+* Register Page
+* Notes Dashboard
+* Create / Edit Note
+
+(Add screenshots here as PNG/JPG files.)
 
 ---
 
-## ⚙️ How to Run Locally
+## 🧪 Development Notes
 
-### Backend
-1. Open `notes-Backend`
-2. Configure database in `application.properties`
-3. Run:mvn spring-boot:run
-
-
-### Frontend
-1. Open `my-notes-Frontend`
-2. Install dependencies:
-npm install
-3. Start app:
-npm run dev
+* Backend waits for MySQL using Docker healthchecks
+* Spring Boot reads env variables automatically
+* Frontend is built once and served via Nginx
 
 ---
 
-## 🎯 Why this project?
+## 📦 Deployment Ready
 
-This project was built to:
-- Practice **real-world Spring Boot security**
-- Understand **frontend-backend integration**
-- Follow **industry-level Git & deployment hygiene**
+This project structure is compatible with:
 
----
-
-## 👨‍💻 Author
-
-**Mohamed Abdur Rahman**  
-Java Full Stack Developer (Fresher – 2025 Graduate)
+* AWS EC2 / ECS
+* Azure App Service
+* DigitalOcean Droplets
+* Any Docker‑based hosting
 
 ---
 
+## 👤 Author
+
+**Mohamed Abdur Rahman**
+
+* GitHub: [https://github.com/Mohamed-Abdur-R](https://github.com/Mohamed-Abdur-R)
+
+---
+
+## 📄 License
+
+This project is open‑source and available for learning and portfolio use.

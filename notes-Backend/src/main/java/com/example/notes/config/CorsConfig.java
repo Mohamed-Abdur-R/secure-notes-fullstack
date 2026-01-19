@@ -1,4 +1,4 @@
-package com.example.notes.security;
+package com.example.notes.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
